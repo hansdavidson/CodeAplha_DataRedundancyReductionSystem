@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Data Integrity Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="glass-container">
+        <h1>Data Redundancy Detection System</h1>
+        <input type="text" id="dataInput" placeholder="Enter unique data...">
+        <button onclick="processData()">Verify & Append</button>
+        
+        <div id="statusBanner" class="hidden"></div>
+        
+        <table id="logTable">
+            <thead><tr><th>Verified Data Hash</th><th>Timestamp</th></tr></thead>
+            <tbody id="logBody"></tbody>
+        </table>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
