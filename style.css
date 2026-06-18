@@ -1,0 +1,90 @@
+/* Base Styles & Background */
+body { 
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+    height: 100vh; 
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    margin: 0;
+}
+
+/* Glassmorphism Container */
+.glass-container { 
+    background: rgba(255, 255, 255, 0.15); 
+    backdrop-filter: blur(15px); 
+    padding: 40px; 
+    border-radius: 20px; 
+    box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+    width: 450px; 
+    text-align: center; 
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* Form Elements */
+h1 { margin-bottom: 25px; font-weight: 300; }
+
+input { 
+    width: 90%; 
+    padding: 14px; 
+    margin: 10px 0; 
+    border-radius: 10px; 
+    border: none; 
+    background: rgba(255, 255, 255, 0.9);
+}
+
+button { 
+    padding: 12px 30px; 
+    background: #ff7e5f; 
+    border: none; 
+    color: white; 
+    font-weight: bold;
+    border-radius: 10px; 
+    cursor: pointer; 
+    transition: transform 0.2s;
+}
+
+button:hover { transform: scale(1.05); }
+
+/* Table Styling */
+table { 
+    width: 100%; 
+    margin-top: 30px; 
+    border-collapse: collapse; 
+    background: rgba(0,0,0,0.1); 
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th, td { 
+    padding: 15px; 
+    border-bottom: 1px solid rgba(255,255,255,0.1); 
+    font-size: 0.9em; 
+}
+
+/* Notifications & Error Pages */
+.hidden { display: none; }
+
+#statusBanner { 
+    margin-top: 20px; 
+    padding: 12px; 
+    background: #4caf50; 
+    border-radius: 8px; 
+    font-weight: bold; 
+}
+
+.error-title { color: #ffcccc; margin-bottom: 20px; }
+.error-message { margin-bottom: 30px; line-height: 1.6; }
+
+.back-link {
+    display: inline-block;
+    padding: 12px 25px;
+    background: rgba(255, 255, 255, 0.2);
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.back-link:hover { background: rgba(255, 255, 255, 0.4); }
